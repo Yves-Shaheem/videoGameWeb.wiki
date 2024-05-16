@@ -1,15 +1,13 @@
 ## Projet d'interface humain-machine 
-### Création d'un jeu vidéo, Lessmilk version objet connecté 
-Lessmilk utilise les technologies suivantes : 
+### Création d'un jeu vidéo, GAMESWJS version objet connecté 
+GAMESWJS utilise les technologies suivantes : 
 * HTML5
 * Javascript
-* Phaser.io
+* Pixi.JS
 * Android Sender
 
-On utilisera le code source du jeu comme base :  
-https://www.lessmilk.com/phaser-game-tutorial/
-
-Dans cette version-là, on va modifier le jeu pour que l'on puisse utiliser un manette Android en tant que input. 
+Pour les keyboard event on a regardé sur ce site-là :  
+https://codepen.io/SkuliOskarsson/pen/ZbJKVW 
 
 Pour la manette, elle utilisera le librairie Android Sender :
 
