@@ -6,7 +6,7 @@ GAMESWJS utilise les technologies suivantes :
 * Pixi.JS
 * Android Sender
 
-Pour les keyboard event on a regardé sur ce site-là :  
+Pour les keyboard events on s'est inspiré de ce site-là :  
 https://codepen.io/SkuliOskarsson/pen/ZbJKVW 
 
 Pour la manette, elle utilisera le librairie Android Sender :
